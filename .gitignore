@@ -1,0 +1,4 @@
+node_modules/
+dist/
+*.js
+!_generate_dataset.cjs

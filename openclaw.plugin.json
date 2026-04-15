@@ -1,0 +1,16 @@
+{
+  "id": "wyszukiwarka-gmin",
+  "name": "Wyszukiwarka Gmin i Powiatów",
+  "description": "Wyszukiwarka gmin i powiatów w Polsce — wpisz nazwę, a zobaczysz województwo, powiat i gminę",
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+      "defaultLimit": {
+        "type": "number",
+        "default": 20,
+        "description": "Domyślna maksymalna liczba zwracanych wyników."
+      }
+    }
+  }
+}
